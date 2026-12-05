@@ -11,7 +11,7 @@ this apology so many times it arrives in my mouth
 already tired, like a song I have overplayed.
 
 I read it back. It sounds like someone else —
-someone braver, or someone lying.
+someone braver, or someone who never meant a word of it.
 So I delete it down to the blinking line,
 a cursor breathing where your name should be,
 and set the phone face-down, as if the dark
